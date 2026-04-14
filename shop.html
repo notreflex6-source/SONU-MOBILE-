@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Certified Devices | Fix & Flex</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Fix<span>&</span>Flex</a>
+            
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="nav-login">Login</a>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-title" style="background: var(--secondary); color: white; padding: 60px 0; text-align: center;">
+            <div class="container">
+                <h1>Shop Certified Devices</h1>
+                <p style="opacity: 0.8; margin-top: 10px;">Premium refurbished phones with 90-day warranty</p>
+            </div>
+        </section>
+
+        <!-- Shop Content -->
+        <section id="shop" class="shop" style="padding: 60px 0;">
+            <div class="container">
+                <!-- Filters -->
+                <div class="shop-controls">
+                    <div class="filter-group">
+                        <label>Brand</label>
+                        <select id="brand-filter">
+                            <option value="all">All Brands</option>
+                            <option value="apple">iPhone</option>
+                            <option value="samsung">Samsung</option>
+                            <option value="google">Google Pixel</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Condition</label>
+                        <select id="condition-filter">
+                            <option value="all">Any Condition</option>
+                            <option value="new">Brand New</option>
+                            <option value="refurbished">Refurbished</option>
+                            <option value="used">Pre-owned</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Sort By</label>
+                        <select id="sort-filter">
+                            <option value="lowest">Price: Lowest</option>
+                            <option value="highest">Price: Highest</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="product-grid">
+                    <div class="product-card" data-brand="apple" data-price="799" data-condition="refurbished">
+                        <div class="product-badge">Refurbished</div>
+                        <img src="assets/phone1.png" alt="iPhone 14 Pro">
+                        <div class="product-info">
+                            <span class="brand">Apple</span>
+                            <h3>iPhone 14 Pro</h3>
+                            <p class="price">$799.00</p>
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-brand="samsung" data-price="649" data-condition="used">
+                        <div class="product-badge">Used</div>
+                        <img src="assets/phone2.png" alt="Galaxy S23">
+                        <div class="product-info">
+                            <span class="brand">Samsung</span>
+                            <h3>Galaxy S23 Ultra</h3>
+                            <p class="price">$649.00</p>
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-brand="google" data-price="499" data-condition="new">
+                        <div class="product-badge accent">New</div>
+                        <img src="assets/phone3.png" alt="Pixel 7 Pro">
+                        <div class="product-info">
+                            <span class="brand">Google</span>
+                            <h3>Pixel 7 Pro</h3>
+                            <p class="price">$499.00</p>
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-brand="apple" data-price="1099" data-condition="new">
+                        <div class="product-badge accent">New</div>
+                        <img src="assets/phone1.png" alt="iPhone 15 Pro">
+                        <div class="product-info">
+                            <span class="brand">Apple</span>
+                            <h3>iPhone 15 Pro</h3>
+                            <p class="price">$1,099.00</p>
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-brand="samsung" data-price="350" data-condition="refurbished">
+                        <div class="product-badge">Refurbished</div>
+                        <img src="assets/phone2.png" alt="Galaxy S21">
+                        <div class="product-info">
+                            <span class="brand">Samsung</span>
+                            <h3>Galaxy S21 FE</h3>
+                            <p class="price">$350.00</p>
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-brand="apple" data-price="450" data-condition="used">
+                        <div class="product-badge">Used</div>
+                        <img src="assets/phone3.png" alt="iPhone 12">
+                        <div class="product-info">
+                            <span class="brand">Apple</span>
+                            <h3>iPhone 12 Mini</h3>
+                            <p class="price">$450.00</p>
+                            <button class="btn btn-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-logo">
+                <a href="index.html" class="logo">Fix<span>&</span>Flex</a>
+                <p>Premium repairs, affordable prices.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Warranty Info</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023-2026 Fix & Flex. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="auth-listener.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
